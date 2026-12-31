@@ -1,0 +1,36 @@
+name: stocklite
+description: Teal by spefifjid — Offline-first POS & inventory system with Supabase background sync, encrypted fast-login vault, and device/location tracking (v4.0).
+publish_to: 'none'
+version: 4.2.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Keep the exact material_ui dependency line from your existing C:\develop\stocklite\pubspec.yaml
+  material_ui: any
+  supabase_flutter: ^2.18.6
+  flutter_secure_storage: ^11.2.0
+  shared_preferences: ^2.5.6
+  connectivity_plus: ^7.3.2
+  geolocator: ^14.0.1
+  device_info_plus: ^13.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+    - assets/icon/app_icon_square.png
+    - assets/images/duck_plum.png
+    - assets/images/duck_milk.png
+    - assets/images/duck_plum.svg
+    - assets/images/duck_milk.svg
+    - assets/images/splash_bg.png
+    - assets/images/signin_bg.png
